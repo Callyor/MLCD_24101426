@@ -1,41 +1,16 @@
-﻿E001,2026-12-22,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-22,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-22,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.006,,传统模型起点线,CL
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.006,,传统模型起点线,CL
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0058,0.4129,...,...
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0059,0.4129,...,...
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0059,0.4129,...,...
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0059,0.4129,...,...
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0059,0.4129,...,...
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0059,0.4129,...,...
-E001,2026-12-23,建立基线，验证评估流水线无误,"原始像素3072维[0,1]",DummyClassifier,CIFAR-10 train,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-23,建立随机猜测基线,"原始像素3072维[0,1]",DummyClassifier(stratified),CIFAR-10 train,strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-23,简单基线：默认LR，衡量传统模型起点,标准化,"Pipeline(Std,LR)",CIFAR-10 train,max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-23,LR 调参 C 对效果的影响,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",...,{'clf__C': 0.01},0.4059±0.0059,0.4129,...,...
-E005a,2026-12-23,随机森林粗粒度网格搜索，抽样缩小参数范围,PCA保留95%方差像素特征,RandomForest,抽样10000训练样本,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]}, best:{'clf__max_depth': 20, 'clf__n_estimators': 100}",0.3644 ± 0.0121,,粗搜确定候选超参范围,CL
-E005b,2026-12-23,随机森林精细网格搜索，全量训练集调参（R6）,PCA保留95%方差像素特征,RandomForest,全量训练集,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]},精搜空间:{'clf__n_estimators': [50, 100, 200], 'clf__max_depth': [20]},best:{'clf__max_depth': 20, 'clf__n_estimators': 200}",0.4498 ± 0.0019,0.4610,精搜选出随机森林最终最优超参,CL
+ʵ��ID,����,����/Ŀ��,���ݰ汾,��������,ģ��,�ؼ�������,CVָ��(��ֵ����׼��),��֤��ָ��,����,������
+E001,2026-12-24,�������ߣ���֤������ˮ������,CIFAR-10 train,"ԭʼ����3072ά[0,1]",DummyClassifier,strategy='most_frequent',accuracy=0.100��0.000,,����10��Ķ��������,CL
+E001-2,2026-12-24,��������²����,CIFAR-10 train,"ԭʼ����3072ά[0,1]",DummyClassifier(stratified),strategy='stratified',accuracy=0.099��0.003,,�ֲ�����²����,CL
+E002,2026-12-24,�򵥻��ߣ�Ĭ��LR��������ͳģ�����,CIFAR-10 train,��׼��,"Pipeline(Std,LR)",max_iter=3000,accuracy=0.343��0.005,,��ͳģ�������,CL
+E003,2026-12-24,LR ���� C ��Ч����Ӱ��,...,PCA95 ���ź�����,"Pipeline(Std,PCA,LR)",{'clf__C': 0.01},0.4059��0.0059,0.4129,...,CL
+E005a,2026-12-24,���ɭ�ִ���������������������С������Χ,����10000ѵ������,PCA����95%������������,RandomForest,"���ѿռ�:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]}, best:{'clf__max_depth': 20, 'clf__n_estimators': 100}",0.3644 �� 0.0121,,����ȷ����ѡ���η�Χ,CL
+E005b,2026-12-24,���ɭ�־�ϸ����������ȫ��ѵ�������Σ�R6��,ȫ��ѵ����,PCA����95%������������,RandomForest,"���ѿռ�:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]},���ѿռ�:{'clf__n_estimators': [50, 100, 150], 'clf__max_depth': [20]},best:{'clf__max_depth': 20, 'clf__n_estimators': 150}",0.4407 �� 0.0036,0.4507,����ѡ�����ɭ���������ų���,CL
+exp_cnn_01,2026-12-24,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426, best_epoch=29",,best_val_acc=0.6973,"Best at epoch 29, val acc 0.6973",CL
+E009,2026-12-24,���ڣ���׼����LR�Ƿ��Ҫ,v1,ԭʼ����,LogisticRegression,"use_scaler=True, max_iter=2000, random_state=24101426",0.3438��0.0047,,,CL
+E009,2026-12-24,���ڣ���׼����LR�Ƿ��Ҫ,v1,ԭʼ����,LogisticRegression,"use_scaler=False, max_iter=2000, random_state=24101426",0.3725��0.0061,,,CL
+E008,2026-12-24,���ڣ�PCA��ά��LR�Ƿ�����,v1,ԭʼ����,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",0.4053��0.0034,,,CL
+E008,2026-12-24,���ڣ�PCA��ά��LR�Ƿ�����,v1,ԭʼ����,LogisticRegression,"use_pca=False, n_components=0.95, max_iter=2000, random_state=24101426",0.3438��0.0047,,,CL
+E008,2026-12-24,���ڣ�PCA��ά��LR�Ƿ�����,v1,ԭʼ����,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",0.4053��0.0034,,,CL
+E008,2026-12-24,���ڣ�PCA��ά��LR�Ƿ�����,v1,ԭʼ����,LogisticRegression,"use_pca=False, n_components=0.95, max_iter=2000, random_state=24101426",0.3438��0.0047,,,CL
+E009,2026-12-24,���ڣ���׼����LR�Ƿ��Ҫ,v1,ԭʼ����,LogisticRegression,"use_scaler=True, max_iter=2000, random_state=24101426",0.3438��0.0047,,,CL
+E009,2026-12-24,���ڣ���׼����LR�Ƿ��Ҫ,v1,ԭʼ����,LogisticRegression,"use_scaler=False, max_iter=2000, random_state=24101426",0.3725��0.0061,,,CL
