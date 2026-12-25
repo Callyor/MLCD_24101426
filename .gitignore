@@ -1,0 +1,27 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- IDE / OS ----
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+*.bak
+
+# ---- 模型权重与训练产物（大文件不入库） ----
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.npz
+
+# ---- 数据集（大文件不入库，下载方式见 data/README.md） ----
+data/raw/
+data/cifar-10-batches-py/
+cifar-10-batches-py/
+*.zip
+*.tar
+*.tar.gz
