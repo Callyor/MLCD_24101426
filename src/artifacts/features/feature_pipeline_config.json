@@ -1,0 +1,35 @@
+{
+  "note": "原已拟合对象（gs_lr_full.pkl / gs_rf_full.pkl / final_model.joblib）不存在，以下为依据 Notebook cell[15]/cell[16] 与超参记录重建的管线设计规格；如需真实统计量（PCA 解释方差等），用 src/models.py 重训后调用本函数即可导出。",
+  "seed": 24101426,
+  "pipelines": {
+    "方案1_标准化": {
+      "steps": [
+        "StandardScaler"
+      ],
+      "适用": "逻辑回归 / SVM / KNN",
+      "notebook_cell": "cell[15]"
+    },
+    "方案2_标准化+PCA": {
+      "steps": [
+        "StandardScaler",
+        "PCA(n_components=0.95, random_state=24101426, svd_solver='randomized')"
+      ],
+      "适用": "逻辑回归 / 随机森林（本实验实际使用的主方案）",
+      "notebook_cell": "cell[16]"
+    }
+  },
+  "best_params_from_log": {
+    "LogisticRegression": {
+      "clf__C": 0.01,
+      "cv_mean": 0.4059,
+      "source": "experiments/experiment_log.csv → E003"
+    },
+    "RandomForestClassifier": {
+      "clf__max_depth": 20,
+      "clf__n_estimators": 150,
+      "cv_mean": 0.4407,
+      "source": "experiments/experiment_log.csv → E005b"
+    }
+  },
+  "fit_rule": "所有 scaler / PCA 只在训练集 fit，验证集与测试集只 transform（R4 公平比较）"
+}

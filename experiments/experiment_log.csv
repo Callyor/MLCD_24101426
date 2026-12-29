@@ -1,15 +1,17 @@
 实验ID,日期,假设/目的,数据版本,特征方案,模型,关键超参数,CV指标(均值±标准差),验证集指标,结论,负责人
-E001,2026-12-25,建立基线，验证评估流水线无误,CIFAR-10 train,"原始像素3072维[0,1]",DummyClassifier,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
-E001-2,2026-12-25,建立随机猜测基线,CIFAR-10 train,"原始像素3072维[0,1]",DummyClassifier(stratified),strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
-E002,2026-12-25,简单基线：默认LR，衡量传统模型起点,CIFAR-10 train,标准化,"Pipeline(Std,LR)",max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
-E003,2026-12-25,LR 调参 C 对效果的影响,...,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",{'clf__C': 0.01},0.4059±0.0059,0.4129,...,CL
-exp_cnn_01,2026-12-25,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426, best_epoch=20",,best_val_acc=0.6992,"Best at epoch 20, val acc 0.6992",CL
-exp_cnn_01,2026-12-25,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.0005, seed=24101426, best_epoch=29",,best_val_acc=0.7004,"Best at epoch 29, val acc 0.7004",CL
-exp_cnn_01,2026-12-25,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426, best_epoch=25",,best_val_acc=0.7011,"Best at epoch 25, val acc 0.7011",CL
-E005a,2026-12-25,随机森林粗粒度网格搜索，抽样缩小参数范围,抽样10000训练样本,PCA保留95%方差像素特征,RandomForest,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]}, best:{'clf__max_depth': 20, 'clf__n_estimators': 100}",0.3644 ± 0.0121,,粗搜确定候选超参范围,CL
-E005b,2026-12-25,随机森林精细网格搜索，全量训练集调参（R6）,全量训练集,PCA保留95%方差像素特征,RandomForest,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]},精搜空间:{'clf__n_estimators': [50, 100, 150], 'clf__max_depth': [20]},best:{'clf__max_depth': 20, 'clf__n_estimators': 150}",0.4407 ± 0.0036,0.4507,精搜选出随机森林最终最优超参,CL
-E005a,2026-12-25,随机森林粗粒度网格搜索，抽样缩小参数范围,抽样10000训练样本,PCA保留95%方差像素特征,RandomForest,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]}, best:{'clf__max_depth': 20, 'clf__n_estimators': 100}",0.3644 ± 0.0121,,粗搜确定候选超参范围,CL
-E005b,2026-12-25,随机森林精细网格搜索，全量训练集调参（R6）,全量训练集,PCA保留95%方差像素特征,RandomForest,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]},精搜空间:{'clf__n_estimators': [50, 100, 150], 'clf__max_depth': [20]},best:{'clf__max_depth': 20, 'clf__n_estimators': 150}",0.4407 ± 0.0036,0.4507,精搜选出随机森林最终最优超参,CL
-E009,2026-12-25,消融：标准化对LR是否必要,v1,原始像素,LogisticRegression,"use_scaler=True, max_iter=2000, random_state=24101426",0.3438±0.0047,,,CL
-E009,2026-12-25,消融：标准化对LR是否必要,v1,原始像素,LogisticRegression,"use_scaler=False, max_iter=2000, random_state=24101426",0.3725±0.0061,,,CL
-E008,2026-12-25,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
+E001,2026-12-26,建立基线，验证评估流水线无误,CIFAR-10 train,"原始像素3072维[0,1]",DummyClassifier,strategy='most_frequent',accuracy=0.100±0.000,,均衡10类的多数类基线,CL
+E001-2,2026-12-26,建立随机猜测基线,CIFAR-10 train,"原始像素3072维[0,1]",DummyClassifier(stratified),strategy='stratified',accuracy=0.099±0.003,,分层随机猜测基线,CL
+E002,2026-12-26,简单基线：默认LR，衡量传统模型起点,CIFAR-10 train,标准化,"Pipeline(Std,LR)",max_iter=3000,accuracy=0.343±0.005,,传统模型起点线,CL
+E003,2026-12-26,LR 调参 C 对效果的影响,...,PCA95 缩放后特征,"Pipeline(Std,PCA,LR)",{'clf__C': 0.01},0.4059±0.0059,0.4129,...,CL
+E005a,2026-12-26,随机森林粗粒度网格搜索，抽样缩小参数范围,抽样10000训练样本,PCA保留95%方差像素特征,RandomForest,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]}, best:{'clf__max_depth': 20, 'clf__n_estimators': 100}",0.3644 ± 0.0121,,粗搜确定候选超参范围,CL
+E005b,2026-12-26,随机森林精细网格搜索，全量训练集调参（R6）,全量训练集,PCA保留95%方差像素特征,RandomForest,"粗搜空间:{'clf__n_estimators': [50, 100], 'clf__max_depth': [10, 20]},精搜空间:{'clf__n_estimators': [50, 100, 150], 'clf__max_depth': [20]},best:{'clf__max_depth': 20, 'clf__n_estimators': 150}",0.4407 ± 0.0036,0.4507,精搜选出随机森林最终最优超参,CL
+exp_cnn_01,2026-12-26,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426, best_epoch=20",,best_val_acc=0.7042,"Best at epoch 20, val acc 0.7042",CL
+E009,2026-12-26,消融：标准化对LR是否必要,v1,原始像素,LogisticRegression,"use_scaler=True, max_iter=2000, random_state=24101426",0.3438±0.0047,,,CL
+E009,2026-12-26,消融：标准化对LR是否必要,v1,原始像素,LogisticRegression,"use_scaler=False, max_iter=2000, random_state=24101426",0.3725±0.0061,,,CL
+E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
+E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",0.3972±0.0049,,,CL
+E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=False, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
+E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
+E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, svd_solver=covariance_eigh, max_iter=2000, random_state=24101426",0.4054±0.0036,,PCA(0.95) 相比无PCA 的 CV 变化 +0.0622，降维在保留95%方差的同时提升了 LR 效果,CL
+E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=False, n_components=0.95, svd_solver=covariance_eigh, max_iter=2000, random_state=24101426",0.3432±0.0056,,对照组：不做 PCA，直接用标准化后的 3072 维原始像素,CL
+E010,2026-12-26,最终模型在测试集上的唯一一次评估,v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426",not used,best_val_acc=0.7042,test acc=0.7041,CL

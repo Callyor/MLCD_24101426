@@ -1,0 +1,7 @@
+﻿tensor,shape,num_params
+net.0.weight,32x3x3x3,864
+net.0.bias,32,32
+net.3.weight,64x32x3x3,18432
+net.3.bias,64,64
+net.7.weight,10x4096,40960
+net.7.bias,10,10

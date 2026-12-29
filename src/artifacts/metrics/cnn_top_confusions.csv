@@ -1,0 +1,16 @@
+﻿rank,true_class,pred_class,count
+1,cat,dog,179
+2,dog,cat,128
+3,ship,airplane,116
+4,automobile,truck,104
+5,bird,deer,101
+6,truck,automobile,87
+7,bird,airplane,83
+8,cat,bird,80
+9,bird,frog,79
+10,deer,horse,76
+11,cat,frog,75
+12,deer,frog,71
+13,deer,bird,69
+14,cat,deer,65
+15,dog,bird,60

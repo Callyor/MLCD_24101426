@@ -25,3 +25,6 @@ cifar-10-batches-py/
 *.zip
 *.tar
 *.tar.gz
+
+# ---- 例外：src/artifacts 下是 KB 级结果数据，需要入库 ----
+!src/artifacts/**

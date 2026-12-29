@@ -1,0 +1,11 @@
+{
+  "weights_file": "cnn_final.pth",
+  "n_test": 10000,
+  "test_accuracy": 0.7041,
+  "macro_f1": 0.7011184469830342,
+  "weighted_f1": 0.7011184469830342,
+  "error_count": 2959,
+  "error_rate": 0.2959,
+  "device": "cuda",
+  "note": "由 src/evaluate.py 用现有权重推理复算，与 Notebook cell[29] 口径一致"
+}
