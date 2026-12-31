@@ -8,10 +8,7 @@ E005b,2026-12-26,随机森林精细网格搜索，全量训练集调参（R6）,全量训练集,PCA保留95
 exp_cnn_01,2026-12-26,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426, best_epoch=20",,best_val_acc=0.7042,"Best at epoch 20, val acc 0.7042",CL
 E009,2026-12-26,消融：标准化对LR是否必要,v1,原始像素,LogisticRegression,"use_scaler=True, max_iter=2000, random_state=24101426",0.3438±0.0047,,,CL
 E009,2026-12-26,消融：标准化对LR是否必要,v1,原始像素,LogisticRegression,"use_scaler=False, max_iter=2000, random_state=24101426",0.3725±0.0061,,,CL
-E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
-E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",0.3972±0.0049,,,CL
-E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=False, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
-E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, max_iter=2000, random_state=24101426",nan±nan,,,CL
 E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=True, n_components=0.95, svd_solver=covariance_eigh, max_iter=2000, random_state=24101426",0.4054±0.0036,,PCA(0.95) 相比无PCA 的 CV 变化 +0.0622，降维在保留95%方差的同时提升了 LR 效果,CL
 E008,2026-12-26,消融：PCA降维对LR是否有用,v1,原始像素,LogisticRegression,"use_pca=False, n_components=0.95, svd_solver=covariance_eigh, max_iter=2000, random_state=24101426",0.3432±0.0056,,对照组：不做 PCA，直接用标准化后的 3072 维原始像素,CL
 E010,2026-12-26,最终模型在测试集上的唯一一次评估,v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426",not used,best_val_acc=0.7042,test acc=0.7041,CL
+exp_cnn_01,2026-12-30,"CIFAR10 CNN baseline, compare with LR/SVM",v1 fixed split,raw image,PyTorch SimpleCNN,"lr=0.001, seed=24101426, best_epoch=20",,best_val_acc=0.6999,"Best at epoch 20, val acc 0.6999",CL
